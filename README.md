@@ -94,4 +94,4 @@ python src/run_analysis.py
 pytest -q
 ```
 
-*Built by a Certified Pharmacy Technician with 10+ years in oncology, 340B hospital and FQHC pharmacy. All data is synthetic.*
+*All data is synthetic and was created for this project. No patient, employer or pricing data is used.*
