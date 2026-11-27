@@ -4,7 +4,7 @@
 
 **Answer:** The two-week habit fails in both directions. It over-stocks fast-moving, next-day supplies and under-stocks the long-lead-time items that matter most.
 
-*Built by a pharmacy technician with 10+ years in oncology compounding, drug ordering and cycle counts. All data is synthetic.*
+*Built by a Certified Pharmacy Technician with 10+ years in oncology, 340B hospital and FQHC pharmacy, whose daily work includes compounding, drug ordering and cycle counts. All data is synthetic.*
 
 ## Key findings (Jul–Dec 2025 test period, 35 supplies)
 
